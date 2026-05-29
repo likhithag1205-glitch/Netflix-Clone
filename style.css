@@ -496,12 +496,12 @@ li{
 
 @media (max-width: 480px) {
     .outer{
-        height:420px;
+        height:500px;
         width:auto;
         padding:2px 4px 2px;
     }
     .content{
-        padding:6px 10px 4px;
+        padding:20px 10px 4px;
     }
     .header{
         height: 40px;
@@ -509,7 +509,7 @@ li{
     .logo{
         top:4px;
         left:4px;
-        height:40px;
+        height:50px;
     }
     .lang{
         height: 24px;
@@ -524,16 +524,19 @@ li{
     }
 
     .data{
-        font-size:26px;
+        padding-top: 20px;
+        font-size:30px;
     }
     h1{
         font-size: 12px;
+        font-weight: lighter;
     }
     p{
-        font-size:14px;
+        font-size:15px;
     }
     #small{
-        font-size:14px;
+        font-size:15px;
+        font-weight: lighter;
     }
     .btn-grp{
         display: flex;
@@ -546,7 +549,7 @@ li{
         font-weight: 100;
     }
     .start{
-        height:30px;
+        height:35px;
         width:45%;
         font-size:14px;
     }
@@ -557,7 +560,7 @@ li{
         
     }
     .page1{
-        font-size: 18px;
+        font-size: 24px;
         padding-bottom: 20px;
        
     }
@@ -570,17 +573,19 @@ li{
     .cards-grp{
         padding-top: 20px;
         gap:10px;
+        display: flex;
+        flex-wrap: wrap;
     }
     .card{
-        height: 120px;
-        width:80px;
+        height: 140px;
+        width:100px;
         border-radius: 10px;
     }
     .card img{
         border-radius: 10px;
     }
     .cards2{
-        height:400px;
+        height:600px;
         width: 100%;
         display: flex;
         flex-direction: column;
@@ -600,17 +605,17 @@ li{
         gap:2px;
     }
     .card2-inner span{
-        font-size:14px;
+        font-size:18px;
         font-family: arial;
         position: relative;
         top:4px;
         left:0px;
-        margin-left: 4px;
+        margin-left: 8px;
         margin-top: 2px;;
     }
     .card2-inner p{
-        font-size:12px;
-        margin-left: 4px;
+        font-size:16px;
+        margin-left: 8px;
         margin-top: 4px;
         font-weight: 200;
         text-align:left;
@@ -623,8 +628,8 @@ li{
         right:10px;
     }
     .page3{
-        height:400px;
-        padding-top: 4px;
+        height:600px;
+        padding-top: 10px;
         
     }
     .card3{
@@ -636,14 +641,13 @@ li{
 }
     .page4{
         height:200px;
-        
     }
     .text{
-        font-size: 14px;
+        font-size: 18px;
     }
     .plus{
         margin-left: auto;
-        font-size: 18px;
+        font-size: 28px;
         padding-right: 4px;
     }
 
@@ -652,11 +656,11 @@ li{
         padding: 4px 4px 4px;
     }
     .t{
-        font-size: 14px;
+        font-size: 16px;
         padding-bottom: 10px;
     }
     ul{
-        gap:4px;
+        gap:8px;
        
     }
     li{
@@ -664,8 +668,8 @@ li{
          
     }
     .links-grp{
-        padding-top: 2px;
-        gap:4px;
+        padding-top: 6px;
+        gap:6px;
         display: flex;
         flex-direction: column;
     }
@@ -674,7 +678,7 @@ li{
     }
     .last{
         padding-top: 10px;
-        font-size: 12px;
+        font-size: 14px;
     }
 
 }

@@ -25,6 +25,11 @@ Buttons and links are non-functional.
 
 Inspired by the official Netflix homepage design.
 
+## Project Live Demo
+
+https://quiet-pegasus-f9fb30.netlify.app/
+
+Copy the link and paste in any Browsing App like Google, Chrome, Microsoft Edge and experience the Live Netflix Clone.
 ## Author
 
 Likhitha Gundeti
